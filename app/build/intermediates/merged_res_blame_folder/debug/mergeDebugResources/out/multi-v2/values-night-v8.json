@@ -1,0 +1,43 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.campusconnect.app-mergeDebugResources-22:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Talha\\Downloads\\CampusConnect\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "1,2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "16,58,105,149,191,235",
+                        "endColumns": "41,46,43,41,43,44",
+                        "endOffsets": "53,100,144,186,230,275"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,97,144,188,230,274",
+                        "endColumns": "41,46,43,41,43,44",
+                        "endOffsets": "92,139,183,225,269,314"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Talha\\.gradle\\caches\\9.6.0\\transforms\\405d07ca3019f71d5245ed615ea20742\\transformed\\appcompat-1.7.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "8,9,10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "319,389,473,557,653,755,857,951",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "384,468,552,648,750,852,946,1035"
+                    }
+                }
+            ]
+        }
+    ]
+}
