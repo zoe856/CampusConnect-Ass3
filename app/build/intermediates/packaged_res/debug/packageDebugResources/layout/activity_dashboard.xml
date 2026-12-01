@@ -1,26 +1,221 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
-    android:padding="20dp" android:background="@color/screen_bg">
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CampusConnect"
-        android:textSize="28sp" android:textStyle="bold" android:textColor="@color/text_main"/>
-    <TextView android:id="@+id/tvWelcome" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="Welcome to your dashboard" android:textSize="16sp" android:textColor="@color/text_muted"
-        android:layout_marginTop="8dp" android:layout_marginBottom="20dp"/>
-    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2"
-        android:rowCount="3" android:useDefaultMargins="true">
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="📚\nCourses" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="📝\nAssignments" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="📅\nAttendance" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="📊\nResults" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="👤\nProfile" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-        <TextView android:layout_width="0dp" android:layout_height="110dp" android:layout_columnWeight="1" android:gravity="center"
-            android:text="🔔\nNotices" android:textSize="20sp" android:textColor="@color/text_main" android:background="@color/surface" android:padding="12dp"/>
-    </GridLayout>
-    <Button android:id="@+id/btnProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="View Profile" android:layout_marginTop="16dp"/>
-    <Button android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Logout"/>
-</LinearLayout>
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Dashboard Layout -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/screen_bg">
+
+        <!-- Toolbar -->
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/surface"
+            android:title="CampusConnect"
+            android:titleTextColor="@color/text_main"/>
+
+        <!-- Tab Navigation -->
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </com.google.android.material.tabs.TabLayout>
+
+        <!-- Main Content Area -->
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <!-- Home Tab Content -->
+
+            <ScrollView
+                android:id="@+id/homeContent"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Welcome Message -->
+
+                    <TextView
+                        android:id="@+id/tvWelcome"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Welcome to your dashboard"
+                        android:textSize="16sp"
+                        android:textColor="@color/text_muted"
+                        android:layout_marginBottom="20dp"/>
+
+                    <!-- Dashboard Grid -->
+
+                    <GridLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:columnCount="2"
+                        android:rowCount="3"
+                        android:useDefaultMargins="true">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="📚&#10;Courses"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="📝&#10;Assignments"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="📅&#10;Attendance"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="📊&#10;Results"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="👤&#10;Profile"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="110dp"
+                            android:layout_columnWeight="1"
+                            android:gravity="center"
+                            android:text="🔔&#10;Notices"
+                            android:textSize="20sp"
+                            android:textColor="@color/text_main"
+                            android:background="@color/surface"
+                            android:padding="12dp"/>
+
+                    </GridLayout>
+
+                    <!-- Marketplace Heading -->
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Campus Marketplace"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_main"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Explore products available for students"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:layout_marginBottom="8dp"/>
+
+                    <!-- Products RecyclerView -->
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rvProducts"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        android:clipToPadding="false"
+                        android:paddingBottom="8dp"/>
+
+                    <!-- Profile Button -->
+
+                    <Button
+                        android:id="@+id/btnProfile"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="View Profile"
+                        android:layout_marginTop="16dp"/>
+
+                    <!-- Logout Button -->
+
+                    <Button
+                        android:id="@+id/btnLogout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Logout"/>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+            <!-- Other Tab Content -->
+
+            <TextView
+                android:id="@+id/tabContent"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_main"
+                android:visibility="gone"/>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Navigation Drawer -->
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/drawer_menu"/>
+
+</androidx.drawerlayout.widget.DrawerLayout>

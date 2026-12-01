@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.campusconnect.app-mergeDebugResources-22:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.example.campusconnect.app-mergeDebugResources-30:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Talha\\.gradle\\caches\\9.6.0\\transforms\\984decb643f6270a0da75c7b3a093a1f\\transformed\\core-1.13.0\\res\\values-en-rXC\\values-en-rXC.xml",
