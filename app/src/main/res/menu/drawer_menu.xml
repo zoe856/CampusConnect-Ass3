@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/drawerHome"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/drawerCategories"
+        android:title="Categories" />
+
+    <item
+        android:id="@+id/drawerFavorites"
+        android:title="Favorites" />
+
+    <item
+        android:id="@+id/drawerProfile"
+        android:title="My Profile" />
+
+    <item
+        android:id="@+id/drawerLogout"
+        android:title="Logout" />
+
+</menu>
